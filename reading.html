@@ -227,10 +227,8 @@ footer { color:var(--muted); }
   };
 
   let lang = 'en';
-  try {
-    const saved = localStorage.getItem('jg-lang');
-    if (saved === 'zh' || saved === 'fr' || saved === 'es' || saved === 'en') lang = saved;
-  } catch (_) {}
+  // Each bookshelf visit starts in English; note pages inherit the selection here.
+  try { localStorage.setItem('jg-lang', lang); } catch (_) {}
 
   const T = (key, n) => {
     const s = UI[key][lang];
