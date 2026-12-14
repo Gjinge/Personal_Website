@@ -94,6 +94,9 @@ body.has-cover .site-header, body.has-cover main, body.has-cover footer { width:
 .intro { color: var(--ink); max-width: none; font-size: 17px; line-height: 1.8; }
 .intro strong { font-weight: 600; }
 .hero-links { display: block; margin-top: 24px; color: var(--muted); font-size: 15px; }
+/* Pronouns and a small Progress Pride flag sit beside the name; the flag keeps its own colours in both themes. */
+h1#name .pronouns { color: var(--muted); font-size: .42em; font-weight: 400; letter-spacing: 0; white-space: nowrap; vertical-align: .35em; }
+h1#name .pride-flag { display: inline-block; width: 21px; height: 14px; margin-left: 10px; vertical-align: .2em; border-radius: 2px; stroke: none; }
 
 .content-section { grid-template-columns: 200px minmax(0, 1fr); gap: 40px; padding: 48px 0; }
 .news-section { border-top: 1px solid var(--rule); }

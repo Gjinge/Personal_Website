@@ -61,12 +61,11 @@
   <main id="main">
     <section class="hero" id="about" aria-labelledby="name">
       <div class="hero-copy">
-        <h1 id="name">Jinge Guo</h1>
+        <h1 id="name"><span>Jinge Guo</span> <span class="pronouns">(He/His)</span><svg class="pride-flag" viewBox="0 0 36 24" role="img" aria-label="Progress Pride flag" focusable="false"><title>Progress Pride flag</title><path fill="#e40303" d="M0 0h36v4H0z"/><path fill="#ff8c00" d="M0 4h36v4H0z"/><path fill="#ffed00" d="M0 8h36v4H0z"/><path fill="#008026" d="M0 12h36v4H0z"/><path fill="#004dff" d="M0 16h36v4H0z"/><path fill="#750787" d="M0 20h36v4H0z"/><path fill="#000" d="M0 0h12.5l12 12-12 12H0z"/><path fill="#784f17" d="M0 0h10l12 12-12 12H0z"/><path fill="#5bcefa" d="M0 0h7.5l12 12-12 12H0z"/><path fill="#f5a9b8" d="M0 0h5l12 12-12 12H0z"/><path fill="#fff" d="M0 0h2.5l12 12-12 12H0z"/><path fill="#fdd817" d="M0 0l12 12L0 24z"/><circle cx="4.3" cy="12" r="2.4" fill="none" stroke="#66338b" stroke-width="1.1"/></svg></h1>
         <p class="affiliation">Southern University of Science and Technology<br><span>Visiting undergraduate, University of Wisconsin–Madison · Fall 2026</span></p>
         <p class="intro">I am an undergraduate in Information Engineering at the <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology (SUSTech)</a> and a visiting undergraduate at the <a href="https://www.wisc.edu/">University of Wisconsin–Madison</a> in Fall 2026. My research interests are <strong>reliable language-model systems</strong> and <strong>multimodal learning for wireless communications</strong>.</p>
         <p class="intro">At my home institution, SUSTech, my advisor is Prof. <a href="https://changshengyou.github.io/">Changsheng You</a>. At UW–Madison, my host advisor is Prof. <a href="https://engineering.wisc.edu/directory/profile/feng-ye/">Feng Ye</a>.</p>
-        <p class="hero-links"><a href="cv.pdf?v=20261214">CV (PDF)</a> · <a href="mailto:jguo399@wisc.edu">jguo399@wisc.edu</a></p>
-      </div>
+        <p class="hero-links"><a href="cv.pdf?v=20261214">CV (PDF)</a> · <a href="mailto:jguo399@wisc.edu">jguo399@wisc.edu</a></p>      </div>
     </section>
 
     <section class="content-section news-section" id="news" aria-labelledby="news-title">
@@ -83,6 +82,14 @@
     <section class="content-section" id="research" aria-labelledby="research-title">
       <div class="section-heading"><h2 id="research-title">Research experience</h2></div>
       <div class="section-body">
+        <article class="entry">
+          <div class="entry-heading"><h3>Networked Multi-User Mixed Reality on Meta Quest 3</h3><span class="date">Fall 2026</span></div>
+          <p class="entry-meta">ECE 699 Independent Study · University of Wisconsin–Madison</p>
+          <p>I built an assistive-listening prototype: on-headset person detection and tracking bind each person to a speech stream, which plays when the wearer looks at them and is captioned by on-device ASR (median 111 ms per 160 ms chunk).</p>
+          <p>I designed cloud-free co-location: headsets lock one printed QR code into local spatial anchors and exchange poses over the LAN, giving up to three headsets one coordinate frame and a peer-to-peer link (6 ms median round trip).</p>
+          <p>On top of it, the headsets share passthrough-camera pictures (64 ms median camera-to-display), live laptop screens over WebRTC, and a Unitree Go2 robot model driven from an in-headset console and a PC MuJoCo simulation.</p>
+          <p>I measured in-headset against PC-side simulation with a probe-based latency test (median command-to-pose 0.9 ms vs. 41 ms) and traced the PC path’s tail (p95 110 ms) to a playout buffer left enlarged after Wi-Fi spikes.</p>
+        </article>
         <article class="entry">
           <div class="entry-heading"><h3>Reliable External Strategy Memory for Frozen Language Models</h3><span class="date">2026</span></div>
           <p class="entry-meta">Collaborative research project · Under double-blind review</p>
@@ -137,8 +144,9 @@
     <section class="content-section" id="skills" aria-labelledby="skills-title">
       <div class="section-heading"><h2 id="skills-title">Technical skills</h2></div>
       <div class="section-body"><dl class="skills-list">
-        <div><dt>Programming</dt><dd>Python, C, R, MATLAB</dd></div>
+        <div><dt>Programming</dt><dd>Python, C#, C, R, MATLAB</dd></div>
         <div><dt>Machine learning</dt><dd>Neural networks, Transformer architectures, multimodal learning, computer vision</dd></div>
+        <div><dt>Mixed reality</dt><dd>Unity, Meta Quest 3 passthrough and spatial anchors, on-device inference, UDP/TCP, WebRTC</dd></div>
         <div><dt>Engineering</dt><dd>Convex optimization, signal processing, wireless communications, digital system design</dd></div>
       </dl></div>
     </section>
